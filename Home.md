@@ -14,3 +14,5 @@ http://localhost:3000/service/branch
             "address": "guramishvili 27",
             "org_id": 4
         }
+
+http://localhost:3000/service/branch/104
