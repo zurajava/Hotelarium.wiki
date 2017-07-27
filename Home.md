@@ -49,3 +49,23 @@ http://localhost:3000/service/service/54
         }
 
 
+
+
+http://localhost:3000/service/room/84
+http://localhost:3000/service/room
+{
+            
+            "room_no": "ds123sdsdc213",
+            "name": "sd",
+            "description": "sd",
+            "branch_id": 84
+        }
+http://localhost:3000/service/room/24
+http://localhost:3000/service/room/44
+{
+            
+            "room_no": "2232sdfds",
+            "name": "sdsdfdsfdsf",
+            "description": "sdsfdsfd",
+            "branch_id": 84
+        }
