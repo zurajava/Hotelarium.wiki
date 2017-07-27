@@ -32,5 +32,20 @@ http://localhost:3000/service/category
         }
 
 http://localhost:3000/service/category/124
+http://localhost:3000/service/service
+{
+           
+            "name": "dfg",
+            "description": "dfgfdg",
+            "branch_id": 84
+        }
+http://localhost:3000/service/service/24
+http://localhost:3000/service/service/54
+{
+           
+            "name": "dfg",
+            "description": "dfgfdg",
+            "branch_id": 84
+        }
 
 
