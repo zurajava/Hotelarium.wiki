@@ -1,4 +1,7 @@
-    "start": "ng serve --proxy-config proxy.config.json",
+heroku logs --source app --tail --app=hotel-management-app
+  
+
+"start": "ng serve --proxy-config proxy.config.json",
 
 
 http://localhost:3000/service/authenticate
